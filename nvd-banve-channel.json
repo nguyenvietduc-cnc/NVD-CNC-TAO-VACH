@@ -2,10 +2,10 @@
     "published": true,
     "channel": "stable",
     "product": "nvd-tool-ban-ve",
-    "version": "119",
-    "download_url": "https://github.com/nguyenvietduc-cnc/NVD-CNC-TAO-VACH/releases/download/banve-119/NVD-Tool-Ban-Ve-119.rbz",
-    "sha256": "183f4397fb3896e606e432996c0fac0a71ce069e23f7bcd9c49fcd6ef5478641",
-    "min_version": "119",
-    "notes": "Xuất PDF nhanh và nhẹ hơn nhiều, lắp ráp chọn nhiều trang / hình để chỉnh cùng lúc, lăn chuột nhảy trang, Quét DIM mặt cắt đúng khoang. Bản bắt buộc: bấm YES để cài. Tài khoản không bị ảnh hưởng.",
-    "sig": "eKXovOkBRqqh_IFSm7f4eRZA33cwldoMxbDJfuGhzJmhYsQ8h4_Cb3_XS1Sup91ltfU7MCXQY3Ad1wsDkoKrpA"
+    "version": "120",
+    "download_url": "https://github.com/nguyenvietduc-cnc/NVD-CNC-TAO-VACH/releases/download/banve-120/NVD-Tool-Ban-Ve-120.rbz",
+    "sha256": "6ebb2ffdfd4481d3c6ddd1f678be4b31703ea834ae2e8f3e24fe0c0b8dd8721e",
+    "min_version": "120",
+    "notes": "Bản vẽ lắp ráp: thêm bảng thông tin riêng ở trang 1 (bấm thẳng lên trang để ghi), nút MÀU với màu chủ đề và tông màu hình, giữ màu vật liệu gốc, 5 hướng mặt cắt A–E. Ghi R bán kính và cạnh xéo trên mặt cắt. Layout và lắp ráp nhanh, mượt hơn nhiều. Bản bắt buộc: bấm YES để cài. Tài khoản không bị ảnh hưởng.",
+    "sig": "VUYeRctn2v2GJYnTebGMyMMPgUOrabEbOCC5UeIEOxlim7oBQUq6QPdMWVxx_ZnCMcicpMrC7WJXq2uxjZRxKw"
 }
