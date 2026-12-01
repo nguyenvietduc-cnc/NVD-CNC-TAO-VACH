@@ -1,9 +1,1 @@
-{
-    "published":  true,
-    "channel":  "stable",
-    "version":  "238",
-    "min_version":  "238",
-    "download_url":  "https://github.com/nguyenvietduc-cnc/NVD-CNC-TAO-VACH/releases/download/238/NVD-Tool-Vach-Tho-238.rbz",
-    "sha256":  "6c5f363832f8371b0714df17a62217aada666eaa027cf7804bc9b210ed6a681b",
-    "notes":  "THÔNG BÁO: Đã có bản cập nhật NVD-Tool Vách Thờ 238. Quý Anh/Chị vui lòng cập nhật để sử dụng bản mới nhất.\n\nNVD chân thành cảm ơn Quý Anh/Chị đã tin tưởng và đồng hành."
-}
+{"published": true, "channel": "stable", "version": "239", "min_version": "238", "download_url": "https://github.com/nguyenvietduc-cnc/NVD-CNC-TAO-VACH/releases/download/239/NVD-Tool-Vach-Tho-239.rbz", "sha256": "aa7e9a88918264371e71988fc5a84d0fdd106566d4251d969e9fa4c4698b4150", "notes": "THÔNG BÁO: Đã có bản cập nhật NVD-Tool Vách Thờ 239. Quý Anh/Chị vui lòng cập nhật để sử dụng bản mới nhất.\n\nNVD chân thành cảm ơn Quý Anh/Chị đã tin tưởng và đồng hành."}
