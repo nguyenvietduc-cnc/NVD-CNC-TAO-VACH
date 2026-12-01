@@ -6,6 +6,6 @@
     "download_url": "https://github.com/nguyenvietduc-cnc/NVD-CNC-TAO-VACH/releases/download/banve-120/NVD-Tool-Ban-Ve-120.rbz",
     "sha256": "6ebb2ffdfd4481d3c6ddd1f678be4b31703ea834ae2e8f3e24fe0c0b8dd8721e",
     "min_version": "120",
-    "notes": "Bản vẽ lắp ráp: thêm bảng thông tin riêng ở trang 1 (bấm thẳng lên trang để ghi), nút MÀU với màu chủ đề và tông màu hình, giữ màu vật liệu gốc, 5 hướng mặt cắt A–E. Ghi R bán kính và cạnh xéo trên mặt cắt. Layout và lắp ráp nhanh, mượt hơn nhiều. Bản bắt buộc: bấm YES để cài. Tài khoản không bị ảnh hưởng.",
-    "sig": "VUYeRctn2v2GJYnTebGMyMMPgUOrabEbOCC5UeIEOxlim7oBQUq6QPdMWVxx_ZnCMcicpMrC7WJXq2uxjZRxKw"
+    "notes": "Thêm bảng thông tin trang 1, nút MÀU, ghi R / cạnh xéo; nhanh mượt hơn. Bấm YES để cài.",
+    "sig": "WbmsDAKVzhW7VNSb9z9wSvyOW1v3GZtTL0vTO-B3_ASxnic6YZKcA02WCPLYp6Qa7oyAoYZdC96Xv_ejpXYXwQ"
 }
