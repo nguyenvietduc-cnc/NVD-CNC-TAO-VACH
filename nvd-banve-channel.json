@@ -2,10 +2,10 @@
     "published": true,
     "channel": "stable",
     "product": "nvd-tool-ban-ve",
-    "version": "121",
-    "download_url": "https://github.com/nguyenvietduc-cnc/NVD-CNC-TAO-VACH/releases/download/banve-121/NVD-Tool-Ban-Ve-121.rbz",
-    "sha256": "5fa571388eea330abd90794fb4649f0f91441a6d605a446248ba08d9aca65958",
-    "min_version": "121",
-    "notes": "Sửa lỗi hình mặt đứng hiện đợt xuyên qua cánh. Bấm YES để cài.",
-    "sig": "OKdGNICFGjuHFIHEkR2L5Kj88XATpfN9sdwLWMDs9IWwshLz0OcNL9mqpwF82pn1wRB8unYeysjaR6XS0CrLeA"
+    "version": "122",
+    "download_url": "https://github.com/nguyenvietduc-cnc/NVD-CNC-TAO-VACH/releases/download/banve-122/NVD-Tool-Ban-Ve-122.rbz",
+    "sha256": "68210759cae8a8085e6b801712dd30ff32d679819f72395690d1a23a2d6f1fed",
+    "min_version": "122",
+    "notes": "Bản 122: dựng mặt bằng 2D chính xác, trang thông tin, ẩn cột phải. Bấm YES để cài.",
+    "sig": "85caFffLJ3tsT2wQIewk5AiKeiQ9SlBmnu33_dW2fk8Ju-fA5Wcpk8kqKNppWlMLk5UDUGZx7WSrH2UM0Nq2Xw"
 }
