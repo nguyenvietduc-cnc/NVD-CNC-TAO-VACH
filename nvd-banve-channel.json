@@ -2,10 +2,10 @@
     "published": true,
     "channel": "stable",
     "product": "nvd-tool-ban-ve",
-    "version": "122",
-    "download_url": "https://github.com/nguyenvietduc-cnc/NVD-CNC-TAO-VACH/releases/download/banve-122/NVD-Tool-Ban-Ve-122.rbz",
-    "sha256": "68210759cae8a8085e6b801712dd30ff32d679819f72395690d1a23a2d6f1fed",
-    "min_version": "122",
-    "notes": "Bản 122: dựng mặt bằng 2D chính xác, trang thông tin, ẩn cột phải. Bấm YES để cài.",
-    "sig": "85caFffLJ3tsT2wQIewk5AiKeiQ9SlBmnu33_dW2fk8Ju-fA5Wcpk8kqKNppWlMLk5UDUGZx7WSrH2UM0Nq2Xw"
+    "version": "123",
+    "download_url": "https://github.com/nguyenvietduc-cnc/NVD-CNC-TAO-VACH/releases/download/banve-123/NVD-Tool-Ban-Ve-123.rbz",
+    "sha256": "dcc8676a6653fc533d7f9b8b056be5628544b1b259b2884bbbe9dbd713d57702",
+    "min_version": "123",
+    "notes": "Bản 123: cánh kính nhìn xuyên, ký hiệu & màu kính. Bấm YES để cài. Cảm ơn bạn!",
+    "sig": "P9yHktVxPVGRr6X_hcMIYARjE53QTExE9P9Dk2CTaDeIc_mrGFqAq5KcJCRUaYi96LIyko4VvuLfVUpMF17xOA"
 }
