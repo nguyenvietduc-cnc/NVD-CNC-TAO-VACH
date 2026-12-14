@@ -1,11 +1,1 @@
-{
-    "published": true,
-    "channel": "stable",
-    "product": "nvd-tool-ban-ve",
-    "version": "123",
-    "download_url": "https://github.com/nguyenvietduc-cnc/NVD-CNC-TAO-VACH/releases/download/banve-123/NVD-Tool-Ban-Ve-123.rbz",
-    "sha256": "dcc8676a6653fc533d7f9b8b056be5628544b1b259b2884bbbe9dbd713d57702",
-    "min_version": "123",
-    "notes": "Bản 123: cánh kính nhìn xuyên, ký hiệu & màu kính. Bấm YES để cài. Cảm ơn bạn!",
-    "sig": "P9yHktVxPVGRr6X_hcMIYARjE53QTExE9P9Dk2CTaDeIc_mrGFqAq5KcJCRUaYi96LIyko4VvuLfVUpMF17xOA"
-}
+{"published": true, "channel": "stable", "product": "nvd-tool-ban-ve", "version": "124", "download_url": "https://github.com/nguyenvietduc-cnc/NVD-CNC-TAO-VACH/releases/download/banve-124/NVD-Tool-Ban-Ve-124.rbz", "sha256": "787b1e391168fc5d66747b7addd187ee252964198568aa88b5b8519bafca7172", "notes": "Bản 124: tải mẫu nhanh, mượt hơn; màu theo từng trang; số kích thước đúng tim; bản vẽ lắp ráp gọn hơn. Bấm YES để cài. Cảm ơn bạn!", "min_version": "124", "sig": "476aQOB1jAUlP-i7p1kqAjo8KS6TE-yr63IT7z1Yz14bDTqn4Cn21K0wFTAXnWp2FxGGTu_1RRn3P_7LHsOc5w"}
