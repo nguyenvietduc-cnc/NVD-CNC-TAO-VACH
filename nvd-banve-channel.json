@@ -1,1 +1,11 @@
-{"published": true, "channel": "stable", "product": "nvd-tool-ban-ve", "version": "124", "download_url": "https://github.com/nguyenvietduc-cnc/NVD-CNC-TAO-VACH/releases/download/banve-124/NVD-Tool-Ban-Ve-124.rbz", "sha256": "787b1e391168fc5d66747b7addd187ee252964198568aa88b5b8519bafca7172", "notes": "Bản 124: tải mẫu nhanh, mượt hơn; màu theo từng trang; số kích thước đúng tim; bản vẽ lắp ráp gọn hơn. Bấm YES để cài. Cảm ơn bạn!", "min_version": "124", "sig": "476aQOB1jAUlP-i7p1kqAjo8KS6TE-yr63IT7z1Yz14bDTqn4Cn21K0wFTAXnWp2FxGGTu_1RRn3P_7LHsOc5w"}
+{
+    "published": true,
+    "channel": "stable",
+    "product": "nvd-tool-ban-ve",
+    "version": "125",
+    "download_url": "https://github.com/nguyenvietduc-cnc/NVD-CNC-TAO-VACH/releases/download/banve-125/NVD-Tool-Ban-Ve-125.rbz",
+    "sha256": "ac590e47d24bedb3e9991f30f43ea0bf9c5d3e25fc01e5adaf6dcd5e01ae9887",
+    "notes": "Đã có bản cập nhật 125: tách hình theo X/Y/Z, xoay như SketchUp. Bấm YES để cài. Cảm ơn bạn đã sử dụng NVD-Tool!",
+    "min_version": "125",
+    "sig": "M4qFr2ru9kaKG1J3-I0ir_HmekK3l2VQlYswUVTMpIP7gae_euFybgQVLfzWu7EGi9vOr4eiUgQ1Nlt93Uqm6A"
+}
