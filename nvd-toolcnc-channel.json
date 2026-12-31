@@ -1,0 +1,11 @@
+{
+    "product": "nvd-tool-cnc",
+    "version": "1",
+    "channel": "stable",
+    "published": true,
+    "min_version": "",
+    "download_url": "https://github.com/nguyenvietduc-cnc/NVD-CNC-TAO-VACH/releases/download/toolcnc-1/NVD-Tool-Cnc-1.rbz",
+    "sha256": "af335775cb67bba12d9a6122d78dee411de9c859a7dac6019c85e1883eb66982",
+    "notes": "Bản bảo mật: tăng chống sao chép mã nguồn, giữ nguyên toàn bộ chức năng.",
+    "sig": "y-JHUjY_--A2k2gs_1oHebYo4Oe4Yqp-UO5j_xa3ecHTlTLHPk_DeqP6u6HE_uV23yQKLl24HG3SxvsWPbUI6Q"
+}
